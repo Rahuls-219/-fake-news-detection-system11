@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Trained artifacts (regenerate with `python train_model.py`)
+model.pkl
+vectorizer.pkl
+
+# Large datasets
+data/*.csv
+!data/README.md
